@@ -1,0 +1,11 @@
+{
+  "model": "llama9",
+  "created_at": "2027-03-01T00:00:00Z",
+  "response": "Blue.",
+  "done": true,
+  "done_reason": "content_filter",
+  "logprobs": [{"token": "Blue", "logprob": -0.01}],
+  "some_new_field": {"nested": true},
+  "total_duration": 1000,
+  "eval_count": 2
+}
